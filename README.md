@@ -2,7 +2,8 @@
 
 **CSC-317 Computer Graphics — Final Project**  
 **Instructor:** Dr. Muhammad Hataba  
-**Presentation Date:** Sunday, December 20, 2026
+
+
 
 A real-time 3D arcade driving and police-pursuit game built with **Three.js** (`^0.187.0`), **WebGL 2**, **custom GLSL shaders**, **JavaScript ES6+ modules**, **HTML5 2D Canvas**, **Web Audio API**, and **Vite** (`^8.4.4`).
 
@@ -146,3 +147,7 @@ npm run preview
 - **Team Contribution Sheet:** `CSC317_ContributionSheet_ViceHorizon.pdf` (1-page breakdown totaling 100%)
 - **Presentation Deck:** `ViceHorizon_Presentation.pptx` (11-slide 16:9 PowerPoint deck with speaker notes)
 - **Media & Demo:** `Screenshots and Demo/` (18 PNG screenshots + gameplay demo video `Recording 2026-12-19 150349.mp4`)
+
+
+- Report: https://drive.google.com/file/d/1W7pAbDVaw1zARoSLcIxhDAA3lcnB6lkj/view?usp=sharing
+- Demo video: https://youtu.be/ml1hzupyVoA
