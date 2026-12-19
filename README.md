@@ -117,5 +117,5 @@ All textures, models and sounds are generated in code. There are no external ass
 ## Submission
 
 - Report: CSC317_FinalReport_TeamName.pdf
-- Demo video: [add link]
+- Demo video: https://youtu.be/ml1hzupyVoA
 - Contribution sheet: submitted separately
