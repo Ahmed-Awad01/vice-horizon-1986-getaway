@@ -22,6 +22,9 @@ npm run dev
 
 Open the local URL printed by Vite (normally `http://localhost:5173`).
 
+
+- Live demo: https://ahmed-awad01.github.io/vice-horizon-1986-getaway/
+
 Production build & preview:
 
 ```bash
