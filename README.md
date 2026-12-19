@@ -126,14 +126,6 @@ Difficulty levels can also be picked directly from the Start Screen cards, HUD `
     └── world/             # Art Deco buildings, instanced Miami decorations, billboards, sky, ocean, ground
 ```
 
-## Verification & Remaining Limitations
-
-- All 31 JavaScript modules pass `node --check` syntax validation with 0 errors.
-- `npm run build` succeeds cleanly with Vite 8.4.4.
-- Live runtime test caught and fixed a `ReferenceError` typo (`targetYawTarget` → `targetYawRate`) in `src/vehicle/CarController.js` and updated `RenderPass` telemetry snapshots in `src/main.js` so `Calls`/`Tris` display real 3D scene counts rather than `OutputPass`'s single full-screen quad.
-- Full multi-stage manual driving/camera/level screenshot walkthrough was interrupted when the browser tab was taken over for direct testing; perform a final playtest pass in your target browser before submission.
-- Minor known limitations: Web Audio unlocks only after the first user gesture (browser policy); `EffectComposer` with `HalfFloatType` MSAA and `UnrealBloomPass` may run slower on older integrated GPUs (can be toggled via `POSTFX.enabled` in `src/core/Constants.js`).
-
 ## Team and Submission
 
 | Team Member | Student ID |
