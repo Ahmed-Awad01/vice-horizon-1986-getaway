@@ -112,8 +112,6 @@ All textures, models and sounds are generated in code. There are no external ass
 
 ## Known limitations
 
-- Audio starts after the first key press (browser autoplay policy).
-- The first-person hood camera was removed because the car body clips into the view.
 - Bloom is off by default and can be slow on older integrated GPUs.
 
 ## Submission
