@@ -146,7 +146,3 @@ npm run preview
 - **Team Contribution Sheet:** `CSC317_ContributionSheet_ViceHorizon.pdf` (1-page breakdown totaling 100%)
 - **Presentation Deck:** `ViceHorizon_Presentation.pptx` (11-slide 16:9 PowerPoint deck with speaker notes)
 - **Media & Demo:** `Screenshots and Demo/` (18 PNG screenshots + gameplay demo video `Recording 2026-12-19 150349.mp4`)
-
-### Sunday, December 20, 2026 — Discussion Format (5–7 Minutes)
-1. **Part 1 — Live Demo & Technical Walkthrough (with Dr. Muhammad Hataba):** Brief overview of the 1986 coastal theme, live Chrome gameplay (`Start` → `L` lighting toggle → `1`/`2`/`3` cameras → GLSL ocean & beacons → drift & VCPD pursuit → extraction), and Q&A on shaders, lighting, transformations, and AI.
-2. **Part 2 — Individual Code & Contribution Review (with the TA):** Each team member walks through their owned `src/` modules, architecture decisions, and verification checks (`node --check`, `npm run build`).
