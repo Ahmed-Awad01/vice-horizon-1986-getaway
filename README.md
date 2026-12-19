@@ -3,6 +3,8 @@
 **CSC-317 Computer Graphics — Final Project**  
 **Instructor:** Dr. Muhammad Hataba  
 
+-Live Demo : https://ahmed-awad01.github.io/vice-horizon-1986-getaway/
+
 
 
 A real-time 3D arcade driving and police-pursuit game built with **Three.js** (`^0.187.0`), **WebGL 2**, **custom GLSL shaders**, **JavaScript ES6+ modules**, **HTML5 2D Canvas**, **Web Audio API**, and **Vite** (`^8.4.4`).
